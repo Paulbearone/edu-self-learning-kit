@@ -1,0 +1,19 @@
+# 本地 Ollama 模型配置示例（Modelfile）
+# 用法：复制本文件，把 FROM 指向你本地已有的模型，按需调整参数。
+#   ollama create my-tutor-model -f Modelfile.local-example
+# 本文件不含任何教材内容；模型权重需自行从合规渠道获取，不随仓库分发。
+
+FROM <your-local-base-model:tag>
+
+# 上下文长度：按显存与用途调整，日常问答 8K 左右，长文档可加大
+PARAMETER num_ctx 8192
+
+# 温度：辅导问答偏低更稳，创意改写可略高
+PARAMETER temperature 0.6
+
+PARAMETER top_p 0.8
+PARAMETER top_k 20
+PARAMETER repeat_penalty 1.05
+
+# 单次最大生成 token：写长文时调大，避免写到一半中断
+PARAMETER num_predict 4096

@@ -1,0 +1,51 @@
+# ===== 教材 / 题库 / 知识库（禁止提交，需使用者自行在本地准备） =====
+textbook/
+knowledge-base/
+knowledge/
+vocab.json
+vocab_raw.txt
+*.vocab
+question-bank.json
+questions.json
+教材/
+题库/
+样例题库/
+
+# ===== 文档与素材 =====
+*.pdf
+*.docx
+*.xlsx
+*.pptx
+*.doc
+*.xls
+*.zip
+*.rar
+*.7z
+*.bak
+*.part
+
+# ===== 语音 / 模型 / 缓存 =====
+voice_cache/
+*.mp3
+*.wav
+*.ogg
+models/
+*.gguf
+*.bin
+*.safetensors
+
+# ===== 运行缓存与日志 =====
+__pycache__/
+*.log
+*.tmp
+.venv/
+venv/
+node_modules/
+output/
+输出/
+
+# ===== 个人本地配置与敏感信息 =====
+.env
+local-config.json
+*.secret
+*.key
